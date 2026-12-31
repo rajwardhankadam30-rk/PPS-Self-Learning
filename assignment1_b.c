@@ -1,3 +1,4 @@
+// Assignment 1B - Logical Error Correction
 #include <stdio.h>
 int main(void) {
     int marks = 35;
