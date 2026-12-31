@@ -1,3 +1,4 @@
+// Assignment 1A - Syntax and Input Debugging
 #include <stdio.h>
 int main(void) {
     int age;
