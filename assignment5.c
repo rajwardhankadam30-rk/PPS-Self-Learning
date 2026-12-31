@@ -1,3 +1,4 @@
+// Assignment 5 - AI Code Documentation
 #include <stdio.h>
 
 int main(void) {
